@@ -6881,3 +6881,11 @@ USERS:
     groups:
       - ring-users
 
+  hostzero:
+    state: present
+    company: 'Hostzero GmbH'
+    email: 'noc@hostzero.com'
+    uid: 5881
+    groups:
+      - ring-users
+

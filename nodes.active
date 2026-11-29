@@ -3161,3 +3161,5 @@ v6node01.ring.nlnog.net OWNER=v6node V4=178.251.228.50 V6=2a09:bfc7:3000:b800::1
 
 [lipta]
 lipta01.ring.nlnog.net OWNER=lipta V4=185.160.141.21 V6=2a0d:1580:30:5::21
+
+[hostzero]
