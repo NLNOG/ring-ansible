@@ -723,6 +723,7 @@ ondiversity01.ring.nlnog.net OWNER=ondiversity V4=91.124.96.58 V6=2a0c:b641:19a:
 v6node01.ring.nlnog.net OWNER=v6node V4=178.251.228.50 V6=2a09:bfc7:3000:b800::1
 lipta01.ring.nlnog.net OWNER=lipta V4=185.160.141.21 V6=2a0d:1580:30:5::21
 hostzero01.ring.nlnog.net OWNER=hostzero V6=2a0e:a1c0:1:235::10
+networkpresence01.ring.nlnog.net OWNER=networkpresence V4=113.212.96.111 V6=2400:c401:1002:11:5054:ff:fe3b:a4d0
 
 [infranode]
 
@@ -3167,3 +3168,4 @@ lipta01.ring.nlnog.net OWNER=lipta V4=185.160.141.21 V6=2a0d:1580:30:5::21
 hostzero01.ring.nlnog.net OWNER=hostzero V6=2a0e:a1c0:1:235::10
 
 [networkpresence]
+networkpresence01.ring.nlnog.net OWNER=networkpresence V4=113.212.96.111 V6=2400:c401:1002:11:5054:ff:fe3b:a4d0
