@@ -6889,3 +6889,11 @@ USERS:
     groups:
       - ring-users
 
+  networkpresence:
+    state: present
+    company: 'Network Presence'
+    email: 'admin@networkpresence.com.au'
+    uid: 5882
+    groups:
+      - ring-users
+
