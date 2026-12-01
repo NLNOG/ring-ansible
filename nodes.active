@@ -225,6 +225,7 @@ ucsc01.ring.nlnog.net OWNER=ucsc V4=128.114.126.2 V6=2607:f5f0:103:2::2
 nordunet01.ring.nlnog.net OWNER=nordunet V4=109.105.111.80 V6=2001:948:4:6::80
 worldstream01.ring.nlnog.net OWNER=worldstream V4=212.8.252.107 V6=2a00:7c80:0:dd::107
 cloudvps04.ring.nlnog.net OWNER=cloudvps V4=85.10.185.34 V6=2a02:348:1200::2f3
+cloudvps02.ring.nlnog.net OWNER=cloudvps V4=85.10.184.39 V6=2a02:348:1200::3a
 elisa01.ring.nlnog.net OWNER=elisa V4=194.157.148.236 V6=2001:998:12:58::719
 corebackbone01.ring.nlnog.net OWNER=corebackbone V4=82.199.134.114 V6=2a01:4a0:61::2
 upcloud01.ring.nlnog.net OWNER=upcloud V4=185.26.50.99 V6=2a04:3540:1000:310:a8aa:aaff:fea0:350d
@@ -1574,6 +1575,7 @@ worldstream01.ring.nlnog.net OWNER=worldstream V4=212.8.252.107 V6=2a00:7c80:0:d
 
 [cloudvps]
 cloudvps04.ring.nlnog.net OWNER=cloudvps V4=85.10.185.34 V6=2a02:348:1200::2f3
+cloudvps02.ring.nlnog.net OWNER=cloudvps V4=85.10.184.39 V6=2a02:348:1200::3a
 
 [veracity]
 
