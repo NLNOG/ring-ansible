@@ -623,6 +623,7 @@ lg_peers:
   OSNET1:
     asn: 212513
     ipv4: 212.81.59.68
+    ipv6: 2a10:fa80:59::44
   PAOCLOUD01:
     asn: 133504
     ipv4: 103.230.123.219
