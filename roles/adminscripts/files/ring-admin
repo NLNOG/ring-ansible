@@ -1503,6 +1503,8 @@ class commands(object):
             sys.exit('%s is not an IPv4 address' % v4)
         if v6 and re.search('\.',v6):
             sys.exit('%s is not an IPv6 address' % v6)
+        if not re.match('-?\d+\.\d+,-?\d+\.\d+', geo):
+            sys.exit('%s is not in Decimal Degrees format' % geo)
         tstamp = time.time()
         city = self.cityname(geo)
         machineid = self.dbinsert('machines', owner=uid, hostname=hostname,
