@@ -897,6 +897,9 @@ lg_peers:
     asn: 61138
     ipv4: 14.1.54.38
     ipv6: 2401:7000:0:a6::2
+  AS215760-AMS-1:
+    asn: 215760
+    ipv6: 2a06:a002:f000:e23::1
 readonly_peers:
   SERNET2:
     asn: 41955
