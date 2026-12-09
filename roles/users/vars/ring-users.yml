@@ -6897,3 +6897,11 @@ USERS:
     groups:
       - ring-users
 
+  siekman:
+    state: present
+    company: 'Siekman'
+    email: 'noc@as218506.net'
+    uid: 5883
+    groups:
+      - ring-users
+
