@@ -6905,3 +6905,11 @@ USERS:
     groups:
       - ring-users
 
+  creasa:
+    state: present
+    company: 'Creasa Commv'
+    email: 'noc@creasa.be'
+    uid: 5884
+    groups:
+      - ring-users
+
