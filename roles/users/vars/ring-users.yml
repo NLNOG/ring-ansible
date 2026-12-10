@@ -6921,3 +6921,11 @@ USERS:
     groups:
       - ring-users
 
+  dispaisy:
+    state: present
+    company: 'DisPaisy Enterprises'
+    email: 'noc@dispaisy.systems'
+    uid: 5886
+    groups:
+      - ring-users
+

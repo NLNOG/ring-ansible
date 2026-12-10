@@ -750,6 +750,7 @@ networkpresence01.ring.nlnog.net OWNER=networkpresence V4=113.212.96.111 V6=2400
 siekman01.ring.nlnog.net OWNER=siekman V6=2001:67c:a90:fffe::10
 creasa01.ring.nlnog.net OWNER=creasa V4=44.31.68.34 V6=2a14:1907:ffff:2::34
 nesox01.ring.nlnog.net OWNER=nesox V4=5.175.239.122 V6=2001:678:a90:1::122
+dispaisy01.ring.nlnog.net OWNER=dispaisy V6=2a06:a002:f000:800::2
 
 [infranode]
 dbmaster.infra.ring.nlnog.net OWNER=job V4=95.211.149.25 V6=2001:1AF8:4013::25
@@ -3242,3 +3243,6 @@ creasa01.ring.nlnog.net OWNER=creasa V4=44.31.68.34 V6=2a14:1907:ffff:2::34
 
 [nesox]
 nesox01.ring.nlnog.net OWNER=nesox V4=5.175.239.122 V6=2001:678:a90:1::122
+
+[dispaisy]
+dispaisy01.ring.nlnog.net OWNER=dispaisy V6=2a06:a002:f000:800::2
