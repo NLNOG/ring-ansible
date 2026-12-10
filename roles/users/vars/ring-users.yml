@@ -6913,3 +6913,11 @@ USERS:
     groups:
       - ring-users
 
+  nesox:
+    state: present
+    company: 'Maik Sussdorf'
+    email: 'noc@dotnic.de'
+    uid: 5885
+    groups:
+      - ring-users
+

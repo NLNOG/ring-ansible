@@ -749,6 +749,7 @@ hostzero01.ring.nlnog.net OWNER=hostzero V6=2a0e:a1c0:1:235::10
 networkpresence01.ring.nlnog.net OWNER=networkpresence V4=113.212.96.111 V6=2400:c401:1002:11:5054:ff:fe3b:a4d0
 siekman01.ring.nlnog.net OWNER=siekman V6=2001:67c:a90:fffe::10
 creasa01.ring.nlnog.net OWNER=creasa V4=44.31.68.34 V6=2a14:1907:ffff:2::34
+nesox01.ring.nlnog.net OWNER=nesox V4=5.175.239.122 V6=2001:678:a90:1::122
 
 [infranode]
 dbmaster.infra.ring.nlnog.net OWNER=job V4=95.211.149.25 V6=2001:1AF8:4013::25
@@ -3238,3 +3239,6 @@ siekman01.ring.nlnog.net OWNER=siekman V6=2001:67c:a90:fffe::10
 
 [creasa]
 creasa01.ring.nlnog.net OWNER=creasa V4=44.31.68.34 V6=2a14:1907:ffff:2::34
+
+[nesox]
+nesox01.ring.nlnog.net OWNER=nesox V4=5.175.239.122 V6=2001:678:a90:1::122
