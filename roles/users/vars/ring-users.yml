@@ -6929,3 +6929,19 @@ USERS:
     groups:
       - ring-users
 
+  mikenetworks:
+    state: present
+    company: 'MikeNetworks S.à r.l.-S.'
+    email: 'noc@as199839.net'
+    uid: 5887
+    groups:
+      - ring-users
+
+  osnet:
+    state: present
+    company: 'OSNET TELEKOM'
+    email: 'noc@osnet.net'
+    uid: 5888
+    groups:
+      - ring-users
+

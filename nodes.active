@@ -3193,3 +3193,7 @@ creasa01.ring.nlnog.net OWNER=creasa V4=44.31.68.34 V6=2a14:1907:ffff:2::34
 nesox01.ring.nlnog.net OWNER=nesox V4=5.175.239.122 V6=2001:678:a90:1::122
 
 [dispaisy]
+
+[mikenetworks]
+
+[osnet]
