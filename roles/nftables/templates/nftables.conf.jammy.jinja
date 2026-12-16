@@ -3,6 +3,13 @@
 flush ruleset
 
 table inet filter {
+    chain prerouting {
+        type filter hook prerouting priority -450;
+        policy accept;
+{% for interface in ansible_facts['interfaces'] %}
+        iifname "{{ interface }}" exthdr frag exists fib daddr type local counter drop # CVE-2026-139281
+{% endfor %}
+    }
     chain input {
         type filter hook input priority 0;
         policy drop;
