@@ -6945,3 +6945,11 @@ USERS:
     groups:
       - ring-users
 
+  jmjr:
+    state: present
+    company: 'JMJR ENTERPRISES OPC'
+    email: 'noc@jmjropc.com'
+    uid: 5889
+    groups:
+      - ring-users
+

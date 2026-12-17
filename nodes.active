@@ -3201,3 +3201,5 @@ mikenetworks01.ring.nlnog.net OWNER=mikenetworks V4=31.24.249.213 V6=2a12:4946:1
 
 [osnet]
 osnet01.ring.nlnog.net OWNER=osnet V4=45.196.232.106 V6=2a10:fa80:1007::144
+
+[jmjr]
