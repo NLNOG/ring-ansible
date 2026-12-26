@@ -6,7 +6,7 @@
 
 - name: "Add powerdns apt repository"
   apt_repository:
-    repo: 'deb [arch=amd64] http://repo.powerdns.com/ubuntu jammy-auth-47 main'
+    repo: 'deb [arch=amd64] http://repo.powerdns.com/ubuntu jammy-auth-51 main'
     state: present
     filename: 'pdns.list'
 
@@ -23,4 +23,3 @@
 
 - name: "Start pdns"
   service: name=pdns state=started
-
