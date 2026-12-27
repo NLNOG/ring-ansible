@@ -832,7 +832,7 @@ USERS:
       - ring-users
 
   teamix:
-    state: present
+    state: absent
     company: 'Proact Deutschland GmbH'
     email: 'rg@teamix.de'
     uid: 5120
@@ -5314,7 +5314,7 @@ USERS:
       - ring-users
 
   pblin:
-    state: present
+    state: absent
     company: 'Public Internet'
     email: 'netops@pblin.net'
     uid: 5685
@@ -6106,7 +6106,7 @@ USERS:
       - ring-users
 
   shift:
-    state: present
+    state: absent
     company: 'Shift Hosting LLC'
     email: 'support@shifthosting.com'
     uid: 5784
@@ -6122,7 +6122,7 @@ USERS:
       - ring-users
 
   dcspine:
-    state: present
+    state: absent
     company: 'Eurofiber CloudInfra'
     email: 'noc@dcspine.com'
     uid: 5786
@@ -6578,7 +6578,7 @@ USERS:
       - ring-users
 
   virtnet:
-    state: present
+    state: absent
     company: 'Virtnet.bond'
     email: 'noc@virtnet.bond'
     uid: 5843
